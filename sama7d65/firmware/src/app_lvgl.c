@@ -212,9 +212,10 @@ void APP_LVGL_Tasks ( void )
                     SYS_TIME_PERIODIC);
             
             /* Demo */
-            #if LV_USE_DEMO_WIDGETS
+            #if LV_USE_DEMO_WIDGETS && !LV_USE_DEMO_BENCHMARK
             lv_demo_widgets();
-            #elif LV_USE_DEMO_BENCHMARK
+            #elif LV_USE_DEMO_WIDGETS && LV_USE_DEMO_BENCHMARK
+            lv_demo_widgets();
             lv_demo_benchmark();
             #elif LV_USE_DEMO_STRESS
             lv_demo_stress();
