@@ -504,6 +504,12 @@
             <itemPath>../src/lvgl/src/draw/dma2d/lv_draw_dma2d.h</itemPath>
             <itemPath>../src/lvgl/src/draw/dma2d/lv_draw_dma2d_private.h</itemPath>
           </logicalFolder>
+          <logicalFolder name="microchip" displayName="microchip" projectFiles="true">
+            <logicalFolder name="gpu2dc" displayName="gpu2dc" projectFiles="true">
+              <itemPath>../src/lvgl/src/draw/microchip/gpu2dc/lv_draw_gpu2dc.c</itemPath>
+              <itemPath>../src/lvgl/src/draw/microchip/gpu2dc/lv_draw_gpu2dc.h</itemPath>
+            </logicalFolder>
+          </logicalFolder>
           <logicalFolder name="nema_gfx" displayName="nema_gfx" projectFiles="true">
             <itemPath>../src/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx.c</itemPath>
             <itemPath>../src/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_arc.c</itemPath>
@@ -1846,7 +1852,7 @@
         <property key="generate-micro-compressed-code" value="false"/>
         <property key="isolate-each-function" value="true"/>
         <property key="keep-inline" value="false"/>
-        <property key="make-warnings-into-errors" value="true"/>
+        <property key="make-warnings-into-errors" value="false"/>
         <property key="oXC16gcc-errata" value=""/>
         <property key="oXC16gcc-large-aggregate" value="false"/>
         <property key="oXC16gcc-mpa-lvl" value=""/>

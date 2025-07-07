@@ -45,6 +45,9 @@
     #include "libs/svg/lv_svg_decoder.h"
 #endif
 
+#if LV_USE_DRAW_GPU2DC
+    #include "draw/microchip/gpu2dc/lv_draw_gpu2dc.h"
+#endif
 #if LV_USE_NEMA_GFX
     #include "draw/nema_gfx/lv_draw_nema_gfx.h"
 #endif
@@ -224,6 +227,10 @@ void lv_init(void)
 
 #if LV_USE_DRAW_SW
     lv_draw_sw_init();
+#endif
+
+#if LV_USE_DRAW_GPU2DC
+    lv_draw_gpu2dc_init();
 #endif
 
 #if LV_USE_NEMA_GFX
